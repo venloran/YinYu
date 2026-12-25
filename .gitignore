@@ -1,0 +1,36 @@
+.gradle/
+.android/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.iml
+.DS_Store
+
+# Local recordings, device screenshots and branding drafts
+/Screen recording/
+/restore-*.png
+/branding/
+
+# Device state, builds and diagnostics
+.externalNativeBuild/
+.cxx/
+*.apk
+*.apks
+*.aab
+*.hprof
+*.log
+*.db
+*.db-*
+
+# Local credentials and signing keys
+.env
+.env.*
+key.properties
+keystore.properties
+signing.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key

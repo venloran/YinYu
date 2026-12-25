@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.YinYu" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FBFAFE</item>
+        <item name="android:windowSplashScreenBackground">#FBFAFE</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
